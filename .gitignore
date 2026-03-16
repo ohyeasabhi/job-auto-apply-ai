@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Playwright session
+browser_session/
+
+# Local storage
+processed_jobs.json
+
+# Reports
+*.xlsx
+
+# Environment
+.venv/
+env/
