@@ -35,12 +35,12 @@ The automation applies the following filters before applying:
 ## Keywords Used
 
 The automation searches jobs for the following keywords:
-
+```
 * Data Analyst
 * Power BI
 * BI Analyst
 * Analytics
-
+```
 Each keyword can apply to **5 jobs**, making a total possible **20 applications per run**.
 
 ---
@@ -54,7 +54,7 @@ Each keyword can apply to **5 jobs**, making a total possible **20 applications 
 * Web Automation Techniques
 
 ---
-
+```
 ## Project Structure
 
 job-auto-apply-ai
@@ -70,35 +70,35 @@ job-auto-apply-ai
 │   ├── browser.py
 │   ├── human.py
 │   └── storage.py
-
+```
 ---
 
 ## Installation
 
 Clone the repository:
-
+```
 git clone https://github.com/YOUR_USERNAME/ai-job-auto-apply.git
-
+```
 Move into the project folder:
-
+```
 cd ai-job-auto-apply
-
+```
 Install dependencies:
-
+```
 pip install -r requirements.txt
-
+```
 Install Playwright browser:
-
+```
 playwright install
-
+```
 ---
 
 ## Running the Automation
 
 Run the script using:
-
+```
 python main.py
-
+```
 The browser will open and use a **persistent login session** so you only need to log in once.
 
 ---
